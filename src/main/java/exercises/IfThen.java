@@ -47,5 +47,55 @@ public class IfThen {
             IO.println("Keep trying");
         }
 
+        /* 🟡 Level 2: Combining conditions */
+
+        /*
+            Exercise 4: Movie entrance
+            You have int age and boolean hasTicket. The person can only get in if they're 18 or older AND have a ticket. Print "You can go in 🎬".
+         */
+
+        int ximenaAge = 19;
+        boolean hastTicket = true;
+
+        if (hastTicket && ximenaAge >= 18) {
+            System.out.println("You can go in 🎬");
+        }
+
+        /*
+            Exercise 5: Weekend
+            You have boolean isSaturday and boolean isSunday. If it's Saturday or Sunday, print "It's the weekend!".
+         */
+
+        boolean isSaturday = true;
+        boolean isSunday = true;
+
+        if (isSaturday || isSunday) {
+            IO.println("It's the weekend!");
+        }
+
+        /*
+            Exercise 6: Temperature range
+            Create an int temperature. If it's between 18 and 25 (both included), print "Perfect weather 😎".
+         */
+
+        int temperature = 23;
+
+        if (temperature >= 18 && temperature <= 25) {
+            IO.println("Perfect weather 😎");
+        }
+
+        /*
+            Exercise 7: Discount
+            You have int purchaseTotal and boolean isMember. There's a discount if the purchase is over 100 or the person is a member, but never if the purchase is 0. Print "You get a discount".
+            (Hint: you'll need &&, || and parentheses.)
+         */
+
+        int purchaseTotal = 50;
+        boolean isMember = true;
+
+        if (purchaseTotal > 0 && (purchaseTotal > 100 || isMember)) {
+            IO.println("You get a discount");
+        }
+
     }
 }
