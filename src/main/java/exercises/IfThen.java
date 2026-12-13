@@ -97,5 +97,122 @@ public class IfThen {
             IO.println("You get a discount");
         }
 
+        /*🟠 Level 3: Ternary operator */
+
+        /*
+            Exercise 8: High or low
+            Create an int level. Using a ternary, store "High level" in a String if level > 50, otherwise "Low level". Print it.
+         */
+
+        int level = 4;
+        String sLevel = (level > 50) ? "High level" : "Low level";
+
+        IO.println(sLevel);
+
+        /*
+            Create an int grade (from 0 to 20). Using a ternary, create a boolean passed that is true if the grade is 11 or more. Then use that boolean in an if to print "You passed! 🎉".
+         */
+
+        int grade = 9;
+        boolean passed = (grade >= 11) ? true : false;
+
+        if (passed) {
+            IO.println("You passed! 🎉");
+        }
+
+        /*
+            Exercise 10: Turn the if into a ternary
+            Rewrite this code using only one ternary and one println:
+
+            boolean isHungry = true;
+            if (isHungry) {
+                System.out.println("Time to eat 🍕");
+            }
+            if (!isHungry) {
+                System.out.println("Not yet");
+            }
+         */
+
+        boolean isHungry = true;
+        String isItTimeToEat = isHungry ? "Time to eat \uD83C\uDF55" : "Not yet";
+        IO.println(isItTimeToEat);
+
+        /* 🔴 Level 4: What does it print? */
+
+        /*
+            Work out the answer in your head first, then check it on your computer.
+
+            Exercise 11
+
+            int a = 10;
+            int b = 20;
+            if ((a > 5) && (b < 15)) {
+                System.out.println("A");
+            }
+            if ((a > 5) || (b < 15)) {
+                System.out.println("B");
+            }
+            if (!(a == 10)) {
+                System.out.println("C");
+            }
+         */
+
+        // B is printed.
+
+        /*
+            Exercise 12
+
+            boolean isGame = false;
+            int points = 100;
+            String message = (!isGame && points >= 100) ? "You won" : "You lost";
+            System.out.println(message);
+        */
+
+        // You won is printed.
+
+        /*
+            Exercise 13: Find the bug 🐛
+
+            java
+            int lives = 3;
+            if (lives = 0) {
+                System.out.println("Game over");
+            }
+        */
+
+        // It should be lives == 0 because within the parenthesis should be a boolean not an assigment.
+
+        /*
+            🏆 Final challenge: Mini video game
+
+            Create these variables:
+
+            boolean gameOver = false;
+            int score = 800;
+            int levelCompleted = 5;
+            int bonus = 100;
+            If gameOver is false, calculate a new int finalScore = score + (levelCompleted * bonus) and print it.
+            If finalScore is greater than 1000 and levelCompleted is greater than or equal to 5, print "New high score!".
+            Using a ternary, create a String rank that says "Expert" if finalScore > 1200, or "Beginner" otherwise. Print it.
+         */
+
+        boolean gameOver = false;
+        int score = 800;
+        int levelCompleted = 5;
+        int bonus = 100;
+        int finalScore = 0;
+
+        if (gameOver == false) {
+            finalScore = score + (levelCompleted * bonus);
+            IO.println(finalScore);
+        }
+
+        if ((finalScore > 1000) && (levelCompleted >= 5)) {
+            IO.println("New high score!");
+        }
+
+        String rank = (finalScore > 1200) ? "Expert" : "Beginner";
+        IO.println(rank);
+
     }
 }
